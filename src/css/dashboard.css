@@ -794,3 +794,20 @@ body.intel-ad-detail-open{overflow:hidden!important}
 .intel-ad-all-view,.intel-ad-detail-view{pointer-events:auto;touch-action:pan-y;-webkit-overflow-scrolling:touch}
 .intel-ad-all-back,.intel-ad-detail-back{position:relative;z-index:10;touch-action:manipulation;-webkit-tap-highlight-color:transparent;cursor:pointer;pointer-events:auto}
 .intel-ad-all-header{pointer-events:auto}
+
+/* SaaS analytics-inspired dashboard polish: deep navy, electric-blue accents, compact metric surfaces */
+body:not(.login-mode) .intel-dashboard{--intel-blue:#638bff;--intel-cyan:#59d6e7;--intel-violet:#a18bff;--intel-green:#4bd6a5}
+body:not(.login-mode) .intel-panel{background:radial-gradient(ellipse at top right,rgba(80,115,255,.09),transparent 42%),linear-gradient(145deg,rgba(19,30,50,.96),rgba(7,14,26,.98));border-color:rgba(130,164,224,.17);border-radius:20px;box-shadow:0 12px 35px rgba(0,0,0,.24),inset 0 1px 0 rgba(255,255,255,.055)}
+body:not(.login-mode) .intel-panel:after{content:'';position:absolute;inset:0;pointer-events:none;border-radius:inherit;background:linear-gradient(120deg,rgba(255,255,255,.025),transparent 38%);opacity:.7}
+body:not(.login-mode) .intel-panel-head h2{letter-spacing:-.035em}
+body:not(.login-mode) .intel-panel-head>button{transition:background .2s,border-color .2s,color .2s}
+body:not(.login-mode) .intel-panel-head>button:hover{background:rgba(93,137,255,.13);border-color:rgba(122,169,255,.35);color:#d9e8ff}
+body:not(.login-mode) .intel-day{background:linear-gradient(160deg,rgba(12,22,39,.74),rgba(5,12,22,.6));border-color:rgba(140,172,220,.11);transition:border-color .2s,background .2s,transform .2s}
+body:not(.login-mode) .intel-day:hover{border-color:rgba(110,161,255,.34);background:rgba(35,57,89,.45);transform:translateY(-1px)}
+body:not(.login-mode) .intel-day.is-today{border-color:rgba(105,164,255,.55);background:linear-gradient(180deg,rgba(55,99,174,.25),rgba(9,18,31,.78));box-shadow:inset 0 0 18px rgba(74,130,255,.07)}
+body:not(.login-mode) .intel-event{border-radius:8px;transition:filter .18s,transform .18s}
+body:not(.login-mode) .intel-event:hover{filter:brightness(1.14);transform:translateX(1px)}
+body:not(.login-mode) .intel-profile{background:rgba(255,255,255,.035);border-color:rgba(150,180,220,.16)}
+body:not(.login-mode) .intel-brand-mark{box-shadow:0 0 24px rgba(65,111,255,.28),inset 0 1px 0 rgba(255,255,255,.16)}
+body:not(.login-mode) .intel-primary{background:linear-gradient(135deg,#5b95ff,#485de2);border-color:rgba(150,195,255,.36);box-shadow:0 8px 24px rgba(53,92,221,.25)}
+@media(prefers-reduced-motion:reduce){body:not(.login-mode) .intel-panel,body:not(.login-mode) .intel-day,body:not(.login-mode) .intel-event{animation:none!important;transition:none!important}}
